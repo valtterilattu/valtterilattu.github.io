@@ -170,6 +170,10 @@ a:hover {
   font-size: 15px;
 }
 
+.site-nav {
+  margin-left: auto;
+}
+
 .site-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -187,6 +191,42 @@ a:hover {
 
 .site-nav a:hover {
   color: var(--accent);
+}
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 20px;
+  border-left: 1px solid var(--line-strong);
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.lang-switch a,
+.lang-switch span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 6px;
+  border-radius: 6px;
+}
+
+.lang-switch a {
+  color: #374151;
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  background: var(--chip);
+  color: var(--ink);
+}
+
+.lang-switch span {
+  background: var(--ink);
+  color: #FFFFFF;
 }
 
 /* Hero */
@@ -587,6 +627,18 @@ a:hover {
   .container {
     padding-left: 20px;
     padding-right: 20px;
+  }
+
+  /* Language switch stays beside the name; the menu wraps below. */
+  .site-nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .lang-switch {
+    padding-left: 0;
+    border-left: 0;
   }
 
   .hero .container {
