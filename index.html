@@ -1,356 +1,268 @@
 <!doctype html>
-<html>
+<html lang="fi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/fontawesome-all.css">
+<title>Valtteri Lattu – Odoo-kehittäjä</title>
+<meta name="description" content="Valtteri Lattu, Odoo-kehittäjä. Toiminnanohjauksen, verkkokaupan, tapahtumien, jäsenyyksien ja osaamisen hallinnan ratkaisut, integraatiot ja versiopäivitykset Odoo 10:stä versioon 19.">
+<meta name="author" content="Valtteri Lattu">
+<link rel="canonical" href="https://valtterilattu.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Valtteri Lattu – Odoo-kehittäjä">
+<meta property="og:description" content="Odoo-toiminnanohjauksen kehitystä, integraatioita ja versiopäivityksiä sekä työkaluja tekoälyavusteiseen ohjelmistokehitykseen.">
+<meta property="og:url" content="https://valtterilattu.github.io/">
+<meta property="og:locale" content="fi_FI">
+<meta name="theme-color" content="#0F766E">
 <link rel="stylesheet" href="css/style.css">
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-<script type="text/javascript" src="js/bootstrap.min.js" ></script>
-<script type="text/javascript" src="js/scrollback.js" ></script>
-<title>Valtteri Lattu</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Valtteri Lattu",
+  "jobTitle": "Software Developer",
+  "worksFor": { "@type": "Organization", "name": "Futural Oy" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Hämeenlinna", "addressCountry": "FI" },
+  "url": "https://valtterilattu.github.io/",
+  "sameAs": [
+    "https://github.com/valtterilattu",
+    "https://www.linkedin.com/in/valtteri-lattu-79299715b/"
+  ],
+  "knowsAbout": ["Odoo", "ERP", "Python", "PostgreSQL", "JavaScript", "REST API", "Claude Code"]
+}
+</script>
 </head>
+<body id="top">
+<a class="skip-link" href="#sisalto">Siirry sisältöön</a>
 
-<body>
-	<header class="nav-wrapper navbar-fixed">
-		
-
-	<nav class="navbar navbar-inverse" id="top-menu" role="navigation">
-		<div class="container-fluid">
-			<div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-target="#navbarCollapse" data-toggle="collapse">	<span class="sr-only">Toggle navigation</span>
-	<span class="icon-bar"></span>
-	<span class="icon-bar"></span>
-	<span class="icon-bar"></span>
-
-                </button>
-            </div>
-		<div class="collapse navbar-collapse" id="navbarCollapse">
-			<ul class="nav navbar-nav navbar-right">
-				<li>
-					<a class="nav-links" href="#home">Etusivu</a>
-				</li>
-				<li>
-					<a class="nav-links" href="#experience">Kokemus</a>
-				</li>
-				<li>
-					<a class="nav-links" href="#skills">Osaaminen</a>
-				</li>
-				<li>
-					<a class="nav-links" href="#interesting">Harrastukset</a>
-				</li>
-			</ul>
-		</div>
-		</div>
-	</div>
-	</nav>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">VL</span>Valtteri Lattu</a>
+    <nav class="site-nav" aria-label="Päävalikko">
+      <ul>
+        <li><a href="#osaaminen">Osaaminen</a></li>
+        <li><a href="#tyot">Työt</a></li>
+        <li><a href="#tekoaly">Tekoäly</a></li>
+        <li><a href="#kokemus">Kokemus</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-		<section class="section" id="home">
-			<div class="my-info" id="info">
-				<div class="information">
-			<p class="info-text">Tervetuloa kotisivuilleni. Olen 23-vuotias nuorimies Hämeenlinnasta. Kesällä 2018 valmistuin tietojenkäsittelyn Tradenomiksi Hämeen ammattikorkeakoulusta. Tällä hetkellä työskentelen ohjelmistoasiantuntijana Oy Tawasta OS Technologies Ltd:ssä.</p>
-			<p class="info-text">Sivustolta löydät tietoa koulutuksistani, työkokemuksestani, osaamisestani ja harrastustuksistani.</p>
-			</div>
-			<ul class="social-media">
-					<li class="social-media-items">
-						<a href="https://www.linkedin.com/in/valtteri-lattu-79299715b/" target="_blank">
-							<span>
-							<i class="fab fa-linkedin"></i>
-							</span>
-						</a>
-					</li>
-					<li class="social-media-items">
-						<a href="https://github.com/valtterilattu" target="_blank">
-						<span>
-							<i class="fab fa-github"></i>
-							</span>
-						</a>
-					</li>
-				</ul>
-			</div>
-		</section>
-		<section class="section" id="experience">
-			<div class="container">
-				<h2>Työkokemus/Koulutus</h2>
-				<div class="col-md-6">
-					<div class="item">
-					<h3>Työkokemus</h3>
-					</div>
-					<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Ohjelmistoasiantuntija</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">07.05.2018-</span>
-					</div>
-				</div>
-					<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Työharjoittelu</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">-</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">KuntaPro Oy</h3>
-						<div class="item-subheading">IT-tukihenkilö</div>
-						<p>Työskentelin KuntaPron asiakaspalvelussa (KuntaPro
-eTiski) ICT -tukihenkilönä. Työtehtävät sisälsivät loppukäyttäjien neuvontaa, häiriön
-selvitystä sekä tilausten käsittelyä. Lisäksi tehtäviin on kuulunut käyttöoikeuksien hallintaa.
-Työtehtävät ovat pääasiassa liittyneet ICT ympäristöön sekä talous- ja henkilöstöhallinnon
-järjestelmiin.</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">01.09.2016 – 31.01.2017</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">KuntaPro Oy</h3>
-						<div class="item-subheading">IT-tukihenkilö</div>
-						<p>Työskentelin KuntaPron asiakaspalvelussa (KuntaPro
-eTiski) ICT -tukihenkilönä. Työtehtävät sisälsivät loppukäyttäjien neuvontaa, häiriön
-selvitystä sekä tilausten käsittelyä. Lisäksi tehtäviin on kuulunut käyttöoikeuksien hallintaa.
-Työtehtävät ovat pääasiassa liittyneet ICT ympäristöön sekä talous- ja henkilöstöhallinnon
-järjestelmiin.</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">26.05.2016 – 31.08.2016</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Hämeenlinnan kaupunki</h3>
-						<div class="item-subheading">Yhdyskuntarakentaja, kesätyöntekijä</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">26.05.2014 – 30.06.2014</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Työssäoppiminen</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">07.04.2014 – 23.05.2014</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Työssäoppiminen</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">07.04.2014 – 23.05.2014</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Tuntityö</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">15.10.2013 – 25.11.2013</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Työssäoppiminen</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">13.08.2013 – 05.10.2013</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Hämeenlinnan kaupunki</h3>
-						<div class="item-subheading">Yhdyskuntarakentaja, kesätyöntekijä</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">03.06.2013 – 26.07.2013</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Tuntityö</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">01.02.2013 – 28.02.2013</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Koulutuskeskus Tavastia</h3>
-						<div class="item-subheading">IT-palvelut, työssäoppiminen</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">12.03.2012 – 05.04.2012</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">Tawasta OS Technologies</h3>
-						<div class="item-subheading">Tuntityö</div>
-						<p>Työtehtävistä info tähän</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">11.11.2011 – 20.12.2011</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-						<h3 class="item-header">HJS</h3>
-						<div class="item-subheading">Futisviikon ohjaaja, kesätyö</div>
-						<p>Työtehtäviini kuului valmentaa ja ohjeistaa nuoria lapsia jalkapallon parissa, jossa järjestettiin harjoituksia sekä viikonlopun kestänyt turnaus.</p>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">06.06.2011 – 12.06.2011</span>
-					</div>
-				</div>
-				</div>
-				<div class="col-md-6">
-					<div class="item">
-					<h3>Koulutus</h3>
-					</div>
-					<div class="item">
-					<div class="item-content">
-					<div class="item-header">
-						<h3>Hämeen ammattikorkeakoulu</h3>
-						<div class="item-subheading">Tietojenkäsittelyn koulutusohjelma</div>
-						<p>Suuntautuminen</p>
-						</div>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">7.8.2018</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-					<div class="item-header">
-						<h3>Ammattiopisto Tavastia</h3>
-						<div class="item-subheading">Tieto ja viestintätekniikan perustutkinto</div>
-						<p>Ohjelmistotuotannon koulutusohjelma</p>
-						</div>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">30.05.2014</span>
-					</div>
-				</div>
-				<div class="item">
-					<div class="item-content">
-					<div class="item-header">
-						<h3>Hyria koulutus Oy</h3>
-						<div class="item-subheading">Verkkokaupan perustajan koulutus</div>
-						<p>Verkkokauppa</p>
-						</div>
-					</div>
-					<div class="item-time">
-						<span class="text-primary">23.10.2012</span>
-					</div>
-				</div>
-				</div>
-			</div>
-		</section>
-		<section class="section" id="skills">
-			<div class="container">
-				<h2>Osaaminen</h2>
-			
-			<div class="row">
-				<div class="col-md-4">
-					<div class="service">
-						<div class="service-icon">
-							<i class="fab fa-html5"></i>
-					</div>
-						<h4>Web development</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="service border">
-						<div class="service-icon">
-							<i class="fas fa-code"></i>
-					</div>
-						<h4>Open Source</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="service">
-						<div class="service-icon">
-							<i class="fas fa-laptop"></i>
-					</div>
-						<h4>Website design</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="service">
-						<h4>Asia 4</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="service border">
-						<h4>Asia 5</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="service">
-						<h4>Asia 6</h4>
-						<p>Lyhyt info</p>
-					</div>
-				</div>
-			</div>
-			</div>
-		
-		</section>
-		<section class="section" id="interesting">
-			<div class="">
-				<h2>Mielenkiinnon kohteet</h2>
-			</div>
-		
-		</section>
-		<footer class="footer">
-			<div class="container">
-				<div class="social-footer">
-					<ul class="social-media">
-					<li class="social-media-items">
-						<a href="https://www.linkedin.com/in/valtteri-lattu-79299715b/" target="_blank">
-							<span>
-							<i class="fab fa-linkedin"></i>
-							</span>
-						</a>
-					</li>
-					<li class="social-media-items">
-						<a href="https://github.com/valtterilattu" target="_blank">
-						<span>
-							<i class="fab fa-github"></i>
-							</span>
-						</a>
-					</li>
-				</ul>
-				</div>
-				<p class="info-text">Valtteri © 2018.</p>
-			</div>
-		</footer>
+
+<main id="sisalto">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-text">
+        <p class="hero-kicker mono">Odoo 10 · 12 · 14 · 16 · 17 · 19 — Python · PostgreSQL · OWL · Claude Code</p>
+        <h1 id="hero-title">Software Developer ja Odoo-kehittäjä</h1>
+        <p class="hero-lead">Kehitän Odoo-toiminnanohjausjärjestelmää laajasti: myynnin, oston, varastonhallinnan, tuotannon, laskutuksen ja projektinhallinnan ratkaisuja sekä tapahtumanhallinnan, jäsenrekisterin, osaamisen hallinnan ja verkkokaupan toteutuksia. Toteutan ratkaisut kokonaisuutena liiketoimintalogiikasta käyttöliittymiin, integraatioihin ja raportteihin. Lisäksi teen versiopäivityksiä ja kehitän työkaluja tekoälyavusteiseen ohjelmistokehitykseen. Toimin Software Developerina Futural Oy:ssä.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://github.com/valtterilattu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/valtteri-lattu-79299715b/">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container stats" aria-label="Lukuina">
+    <div><p class="stat-value">700+</p><p class="stat-label">Odoo-moduulia, joissa olen tekijänä</p></div>
+    <div><p class="stat-value">6</p><p class="stat-label">Odoo-versiota: 10, 12, 14, 16, 17 ja 19</p></div>
+    <div><p class="stat-value">10+</p><p class="stat-label">integraatiota ulkoisiin palveluihin</p></div>
+    <div><p class="stat-value">2018–</p><p class="stat-label">Odoo-kehitystä työkseni</p></div>
+  </section>
+
+  <section id="osaaminen" class="container section" aria-labelledby="osaaminen-title">
+    <div class="split">
+      <div class="split-aside">
+        <h2 id="osaaminen-title" class="section-title">Mitä teen</h2>
+        <p class="section-intro">Koko Odoo-toteutuksen elinkaari: tarpeen selvityksestä kehitykseen, testaukseen, versiopäivityksiin ja ylläpitoon.</p>
+        <ul class="chips" aria-label="Tekniikat">
+          <li class="chip">Python</li>
+          <li class="chip">PostgreSQL</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">OWL</li>
+          <li class="chip">QWeb</li>
+          <li class="chip">REST / FastAPI</li>
+          <li class="chip">Git</li>
+          <li class="chip">Playwright</li>
+          <li class="chip">Claude Code</li>
+        </ul>
+      </div>
+      <ul class="split-main feature-list">
+        <li>
+          <h3>Tapahtumat ja ilmoittautumiset</h3>
+          <p>Tapahtuman koko elinkaari: puhujahaku ja esitysten arviointi, ilmoittautuminen kyselylomakkeella, liput itselle ja muille, jonotuslista, peruutukset, todistukset ja automaattiset viestit.</p>
+        </li>
+        <li>
+          <h3>Jäsenyydet ja yhdistystoiminta</h3>
+          <p>Jäsenrekisterit ja jäsenmaksut, jäsenhinnoittelu, luottamustehtävät, palkitsemiset ja jäsenten omat tiedot verkossa.</p>
+        </li>
+        <li>
+          <h3>Osaaminen ja koulutus</h3>
+          <p>Osaamisprofiilit ja CV:t, tutkintojen ja osaamisen hallinta, näyttöjen arviointi, aiemmin hankitun osaamisen tunnustaminen sekä verkkokurssit.</p>
+        </li>
+        <li>
+          <h3>Itsepalvelu verkossa</h3>
+          <p>Verkkokauppa ja kassaprosessi, tilausten peruutus, kulukorvausten ja tukipyyntöjen jättäminen sekä kyselyt käsittelyvaiheineen.</p>
+        </li>
+        <li>
+          <h3>Sopimukset, laskutus ja raportit</h3>
+          <p>Toistuva sopimuslaskutus, perintä, Finvoice-verkkolaskut sekä laskujen, tilausten ja kyselyvastausten PDF- ja Excel-raportit.</p>
+        </li>
+        <li>
+          <h3>Tuotteet, varasto ja osto</h3>
+          <p>Tuotteiden materiaalitiedot pakkausasetusta (PPWR) varten, standardien vaatimustenmukaisuuden arviointi, viivakoodivastaanotto, tarrat ja ostotilaukset.</p>
+        </li>
+        <li>
+          <h3>Integraatiot ja rajapinnat</h3>
+          <p>REST-rajapinnat FastAPI:lla, maksu-, taloushallinto-, CRM- ja sähköisen allekirjoituksen palvelut sekä CSV- ja Excel-tuonnit.</p>
+        </li>
+        <li>
+          <h3>Käyttöoikeudet ja tietosuoja</h3>
+          <p>Käyttäjäroolit, monen yrityksen ympäristöt, henkilötietojen anonymisointi, suostumusten hallinta ja henkilötunnusten käsittely.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="tyot" class="container section" aria-labelledby="tyot-title">
+    <h2 id="tyot-title" class="section-title">Valittuja töitä</h2>
+    <p class="section-intro">Esimerkkejä moduuleista, joiden tekijänä olen.</p>
+    <div class="cards">
+      <article class="card">
+        <p class="card-kind">Maksaminen</p>
+        <h3>Paytrail-maksutapa</h3>
+        <p class="card-desc">Verkkomaksut Odooseen Paytrail-maksupalvelun kautta.</p>
+        <ul class="tags" aria-label="Odoo-versiot"><li class="tag">Odoo 17</li><li class="tag">Odoo 19</li></ul>
+      </article>
+      <article class="card">
+        <p class="card-kind">Taloushallinto</p>
+        <h3>Fennoa- ja Netvisor Sign -integraatiot</h3>
+        <p class="card-desc">Tietojen siirto Fennoa-taloushallintoon sekä yleiskäyttöinen sähköisen allekirjoituksen liittymä mille tahansa Odoon asiakirjalle.</p>
+        <ul class="tags" aria-label="Odoo-versiot"><li class="tag">Odoo 17</li><li class="tag">Odoo 19</li></ul>
+      </article>
+      <article class="card">
+        <p class="card-kind">Rajapinnat</p>
+        <h3>REST-rajapinnat ja tuonnit</h3>
+        <p class="card-desc">FastAPI-rajapintojen lokitus sekä CSV- ja Excel-tuontien kehys, jossa tuonnit etenevät määriteltyinä vaiheina.</p>
+        <ul class="tags" aria-label="Odoo-versiot"><li class="tag">Odoo 17</li></ul>
+      </article>
+      <article class="card">
+        <p class="card-kind">Versiosiirrot</p>
+        <h3>Satoja moduuleja uusiin versioihin</h3>
+        <p class="card-desc">Moduulit versio kerrallaan Odoo 10:stä aina versioon 19 asti toiminta säilyttäen.</p>
+        <ul class="tags" aria-label="Versiosiirrot"><li class="tag">10 → 12</li><li class="tag">12 → 14</li><li class="tag">14 → 17</li><li class="tag">17 → 19</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="tekoaly" class="ai" aria-labelledby="tekoaly-title">
+    <div class="container split">
+      <div class="split-aside">
+        <p class="ai-kicker mono">Claude Code · agentit · Playwright</p>
+        <h2 id="tekoaly-title">Tekoäly osana Odoo-kehitystä</h2>
+        <p class="ai-lead">Kehitän työkaluja tekoälyavusteiseen Odoo-kehitykseen. Tekoäly tekee työn samojen sääntöjen mukaan kuin kokenut kehittäjä, ja jokainen muutos tarkistetaan ennen kuin se päätyy asiakkaalle.</p>
+      </div>
+      <ul class="split-main feature-list">
+        <li>
+          <h3>Kehitysohjeet tekoälylle</h3>
+          <p>Odoo-kehityksen, versiosiirtojen ja vianselvityksen työtavat taitoina, joita tekoäly noudattaa joka kerta.</p>
+        </li>
+        <li>
+          <h3>Katselmointiagentit</h3>
+          <p>Erilliset agentit tarkistavat logiikan, tietoturvan, käyttöliittymän ja integraatiot jokaisesta muutoksesta.</p>
+        </li>
+        <li>
+          <h3>Laatuportit</h3>
+          <p>Automaattiset tarkistukset varmistavat käännökset, dokumentaation, versionumerot ja koodin tyylin ennen kuin työ on valmis.</p>
+        </li>
+        <li>
+          <h3>Selaintestaus</h3>
+          <p>Tekoäly testaa valmiin moduulin oikeassa Odoossa Playwrightilla eri käyttäjärooleilla ja korjaa löydökset.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="background">
+    <div class="container">
+      <section id="kokemus" class="experience" aria-labelledby="kokemus-title">
+        <h2 id="kokemus-title" class="section-title">Työkokemus</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">2018 – nyt</p>
+            <h3>Software Developer</h3>
+            <p class="org">Futural Oy (aiemmin Oy Tawasta OS Technologies Ltd)</p>
+            <p class="desc">Odoo-moduulien suunnittelu ja kehitys toiminnanohjauksen, verkkokaupan, tapahtumien, jäsenyyksien ja osaamisen hallinnan tarpeisiin, integraatiot ulkoisiin palveluihin sekä versiopäivitykset Odoo 10:stä versioon 19. Aiempi tehtävänimike ohjelmistoasiantuntija.</p>
+          </li>
+          <li>
+            <p class="when">2016 – 2017</p>
+            <h3>IT-tukihenkilö</h3>
+            <p class="org">KuntaPro Oy</p>
+            <p class="desc">Käyttäjätuki, häiriöiden selvitys, tilausten käsittely ja käyttöoikeuksien hallinta ICT-, talous- ja henkilöstöhallinnon järjestelmissä.</p>
+          </li>
+          <li>
+            <p class="when">2011 – 2014</p>
+            <h3>Harjoittelu ja tuntityöt</h3>
+            <p class="org">Oy Tawasta OS Technologies Ltd (nykyisin Futural Oy)</p>
+            <p class="desc">Useita työjaksoja opintojen aikana.</p>
+          </li>
+        </ol>
+      </section>
+
+      <div class="background-side">
+        <section aria-labelledby="koulutus-title">
+          <h2 id="koulutus-title">Koulutus</h2>
+          <ul class="education">
+            <li>
+              <p class="when">2018</p>
+              <h3>Tradenomi, tietojenkäsittely</h3>
+              <p>Hämeen ammattikorkeakoulu</p>
+            </li>
+            <li>
+              <p class="when">2014</p>
+              <h3>Tieto- ja viestintätekniikan perustutkinto</h3>
+              <p>Ammattiopisto Tavastia</p>
+            </li>
+            <li>
+              <p class="when">2012</p>
+              <h3>Verkkokaupan perustajan koulutus</h3>
+              <p>Hyria koulutus Oy</p>
+            </li>
+          </ul>
+        </section>
+        <section class="industries" aria-labelledby="toimialat-title">
+          <h2 id="toimialat-title">Toimialat</h2>
+          <ul class="chips">
+            <li class="chip">Järjestöt ja liitot</li>
+            <li class="chip">Oppilaitokset</li>
+            <li class="chip">Teollisuus ja valmistus</li>
+            <li class="chip">Verkkokauppa</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Valtteri Lattu · Hämeenlinna</p>
+    <div class="footer-links">
+      <a href="https://github.com/valtterilattu">GitHub</a>
+      <a href="https://www.linkedin.com/in/valtteri-lattu-79299715b/">LinkedIn</a>
+      <a href="https://github.com/valtterilattu/valtterilattu.github.io">Sivun lähdekoodi</a>
+      <a class="btn to-top" href="#top">
+        Takaisin ylös
+        <span class="to-top-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span>
+      </a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
