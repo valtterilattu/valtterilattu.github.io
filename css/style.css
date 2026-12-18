@@ -460,7 +460,7 @@ a:hover {
   gap: 56px;
 }
 
-.background-side h2 {
+.background-side h2:not(.section-title) {
   font-size: 28px;
   margin-bottom: 24px;
 }
@@ -511,29 +511,6 @@ a:hover {
 .timeline .desc {
   color: var(--muted);
   font-size: 16px;
-}
-
-.education {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.education li {
-  padding: 18px 20px;
-  background: #FFFFFF;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-}
-
-.education h3 {
-  margin-top: 2px;
-  font-size: 17px;
-}
-
-.education p:last-child {
-  color: var(--muted);
-  font-size: 15px;
 }
 
 .industries .chip {
@@ -673,8 +650,7 @@ a:hover {
 
   .card,
   .feature-list li,
-  .timeline li,
-  .education li {
+  .timeline li {
     break-inside: avoid;
   }
 
