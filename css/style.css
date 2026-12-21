@@ -3,7 +3,6 @@
 :root {
   --accent: #0F766E;
   --accent-dark: #115E59;
-  --accent-tint: #E3F1EF;
   --mint: #8FE3CB;
   --mint-light: #B5EFDD;
   --pine: #0B2B26;
@@ -275,7 +274,6 @@ a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
   min-height: 48px;
   padding: 0 20px;
   border: 1px solid var(--pine-line);
@@ -473,18 +471,6 @@ a:hover {
   border-radius: 16px;
   background: #FFFFFF;
   box-shadow: var(--shadow);
-}
-
-.card-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  margin-bottom: 20px;
-  border-radius: 12px;
-  background: var(--accent-tint);
-  color: var(--accent);
 }
 
 .card-kind {
@@ -761,7 +747,6 @@ a:hover {
   .site-header,
   .hero-actions,
   .portrait,
-  .card-icon,
   .site-footer a[href^="#"] {
     display: none;
   }
